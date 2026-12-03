@@ -1,16 +1,16 @@
 # SSL expiration monitoring
 
-**Checked on 2026-12-02 23:28**
+**Checked on 2026-12-04 03:07**
 
 | Domain | Remained | Status       |
 |--------|----------|--------------|
-| dpe.ac     | 81 Day   | ✅ |
-| dpedu.ir     | 82 Day   | ✅ |
+| dpe.ac     | 79 Day   | ✅ |
+| dpedu.ir     | 80 Day   | ✅ |
 | dpgoal.com     | Failed to connect: php_network_getaddresses: getaddrinfo for dpgoal.com failed: Name or service not known (0)       | ❌ |
-| dpmaharat.com     | 68 Day   | ✅ |
-| borhanbs.ir     | 80 Day   | ✅ |
-| danesh-online.com     | 83 Day   | ✅ |
-| ava-crm.ir     | 81 Day   | ✅ |
-| darkoobjob.ir     | 31 Day   | ✅ |
-| mettis.ir     | 55 Day   | ✅ |
-| liaan.ir     | 58 Day   | ✅ |
+| dpmaharat.com     | 66 Day   | ✅ |
+| borhanbs.ir     | 78 Day   | ✅ |
+| danesh-online.com     | 81 Day   | ✅ |
+| ava-crm.ir     | 79 Day   | ✅ |
+| darkoobjob.ir     | 29 Day   | ✅ |
+| mettis.ir     | 53 Day   | ✅ |
+| liaan.ir     | 56 Day   | ✅ |
